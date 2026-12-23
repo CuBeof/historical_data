@@ -1,0 +1,6 @@
+/target/
+/catalog/
+/cache/
+.env
+*.zip
+*.parquet
